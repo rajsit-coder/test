@@ -12,4 +12,4 @@ jobs:
     steps:
       - name: Ping API
         run: |
-          curl -f https://your-api.onrender.com/health
+          curl -f https://gymsense-6rqn.onrender.com/api/health
